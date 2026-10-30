@@ -1,0 +1,13 @@
+=MoonOS Wiki=
+The Wiki for MoonOS enquiries, chats and more!
+All about the repo here.
+
+{| class="wikitable"
+|-
+! For Starters... !! Wanna edit the OS?
+|-
+| You'd want to find out what on earth MoonOS is in the first place. || Ask me first, and don't do anything stupid to it.
+|-
+! Section
+| Paragraph
+|}
